@@ -1,0 +1,27 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="FinalProject.Site" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <h1>Order Database</h1>
+            <p> <asp:HyperLink ID="HyperLinkHome" runat="server" NavigateUrl="~/Default.aspx">Home</asp:HyperLink> | 
+                <asp:HyperLink ID="HyperLinkOrders" runat="server" NavigateUrl="~/Orders.aspx">Orders</asp:HyperLink> | 
+                <asp:HyperLink ID="HyperLinkOrderDetails" runat="server" NavigateUrl="~/OrderDetails.aspx">Order Details</asp:HyperLink> | 
+                <asp:HyperLink ID="HyperLinkCustomers" runat="server" NavigateUrl="~/Customers.aspx">Customers</asp:HyperLink> | 
+                <asp:HyperLink ID="HyperLinkProducts" runat="server" NavigateUrl="~/Products.aspx">Products</asp:HyperLink> |              
+                <asp:HyperLink ID="HyperLinkAddresses" runat="server" NavigateUrl="~/Addresses.aspx">Addresses</asp:HyperLink></p>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
